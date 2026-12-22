@@ -1,9 +1,16 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Explore full-stack web development projects by Ravi Kumar, including WellnessAI, CineTrack, TaskFlow, Quiz Master, MegaBlog, and Expense Tracker."
+  >
+
   <title>Projects | Ravi Kumar</title>
 
   <link rel="stylesheet" href="style.css">
@@ -17,9 +24,12 @@
 </head>
 
 <body>
+
   <div class="site-shell">
 
+    <!-- Header -->
     <header class="page-header">
+
       <a href="index.html" class="brand">
         <span class="brand-symbol">&lt;/&gt;</span>
         <span>ravi.dev</span>
@@ -33,8 +43,10 @@
       >
         <span id="themeIcon">☾</span>
       </button>
+
     </header>
 
+    <!-- Navigation -->
     <nav class="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="education.html">Education</a>
@@ -45,721 +57,499 @@
 
     <main>
 
+      <!-- Page Introduction -->
       <section class="page-intro">
+
         <p class="eyebrow">// selected_work</p>
+
         <h1>Projects</h1>
+
         <p>
-          A collection of applications built while learning web development,
-          programming, and practical problem solving.
+          A collection of applications I've built while exploring
+          frontend development, backend systems, databases, and AI integration.
         </p>
+
       </section>
 
+      <!-- Project Toolbar -->
       <section class="project-toolbar">
+
         <div>
-          <span class="project-count">09</span>
+          <span class="project-count">06</span>
           <span>projects documented</span>
         </div>
 
         <div class="project-filters">
-          <button class="filter-button active" data-filter="all">All</button>
-          <button class="filter-button" data-filter="web">Web</button>
-          <button class="filter-button" data-filter="javascript">JavaScript</button>
-          <button class="filter-button" data-filter="productivity">Productivity</button>
+
+          <button class="filter-button active" data-filter="all" type="button">
+            All
+          </button>
+
+          <button class="filter-button" data-filter="react" type="button">
+            React
+          </button>
+
+          <button class="filter-button" data-filter="fullstack" type="button">
+            Full Stack
+          </button>
+
+          <button class="filter-button" data-filter="ai" type="button">
+            AI
+          </button>
+
         </div>
+
       </section>
 
+      <!-- Projects -->
       <section class="project-grid" aria-label="Portfolio projects">
 
-        <!-- PROJECT 01: TIC TAC TOE -->
-
-        <article class="project-card" data-category="javascript web">
-
-          <div class="project-banner">
-            <i class="fa-brands fa-slack"></i>
-
-            <div class="banner-text">
-              <h1 class="banner-title">Tic Tac Toe</h1>
-              <p class="banner-subtitle">THINK • PLAY • WIN</p>
-            </div>
-
-            <span class="project-number">01</span>
-          </div>
-
-          <div class="project-content">
-
-            <div class="project-header">
-              <span class="project-type">JavaScript Game</span>
-              <span class="project-status">completed</span>
-            </div>
-
-            <h2>Tic Tac Toe Game</h2>
-
-            <p>
-              A browser-based Tic Tac Toe game featuring interactive gameplay,
-              win detection, draw detection, turn handling, and restart
-              functionality. Built to practice JavaScript logic, DOM
-              manipulation, and event handling.
-            </p>
-
-            <div class="technology-list">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>DOM Manipulation</span>
-              <span>Event Handling</span>
-            </div>
-
-            <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; margin-top: 1rem;">
-              <a
-                href="https://github.com/RAVISHEORAN151/tic-tac-toe"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-brands fa-github"></i> View Source Code →
-              </a>
-            </div>
-
-          </div>
-        </article>
-
-
-        <!-- PROJECT 02: ROCK PAPER SCISSORS -->
-
-        <article class="project-card" data-category="javascript web">
+        <!-- 01. WellnessAI -->
+        <article class="project-card" data-category="react fullstack ai">
 
           <div class="project-banner">
 
-            <div style="display: flex; gap: 0.1rem;">
-              <i class="fa-solid fa-hand-back-fist"></i>
-              <i class="fa-solid fa-hand"></i>
-              <i class="fa-solid fa-hand-scissors"></i>
-            </div>
-
-            <div class="banner-text">
-              <h1 class="banner-title">Rock Paper Scissors</h1>
-              <p class="banner-subtitle">PICK • CLASH • SCORE</p>
-            </div>
-
-            <span class="project-number">02</span>
-          </div>
-
-          <div class="project-content">
-
-            <div class="project-header">
-              <span class="project-type">JavaScript Game</span>
-              <span class="project-status">completed</span>
-            </div>
-
-            <h2>Rock Paper Scissors</h2>
-
-            <p>
-              An interactive Rock Paper Scissors game featuring random
-              computer moves, dynamic score tracking, user input handling,
-              and instant result feedback. Designed to practice JavaScript
-              conditional logic, randomization, and DOM manipulation.
-            </p>
-
-            <div class="technology-list">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>DOM Manipulation</span>
-              <span>Math.random()</span>
-            </div>
-
-            <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; margin-top: 1rem;">
-              <a
-                href="https://github.com/RAVISHEORAN151"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-brands fa-github"></i> View GitHub Profile →
-              </a>
-            </div>
-
-          </div>
-        </article>
-
-
-        <!-- PROJECT 03: CURRENCY CONVERTER -->
-
-        <article class="project-card" data-category="javascript web">
-
-          <div class="project-banner">
-
-            <div style="display: flex; gap: 0.3rem;">
-              <i class="fa-solid fa-dollar-sign"></i>
-              <i class="fa-solid fa-arrows-rotate"></i>
-              <i class="fa-solid fa-indian-rupee-sign"></i>
-            </div>
-
-            <div class="banner-text">
-              <h1 class="banner-title">Currency Converter</h1>
-              <p class="banner-subtitle">CONVERT • CALCULATE • DECIDE</p>
-            </div>
-
-            <span class="project-number">03</span>
-          </div>
-
-          <div class="project-content">
-
-            <div class="project-header">
-              <span class="project-type">API Application</span>
-              <span class="project-status">completed</span>
-            </div>
-
-            <h2>Currency Converter</h2>
-
-            <p>
-              A currency conversion application that retrieves exchange
-              rates through a REST API and converts amounts between
-              different currencies. Features include currency selection,
-              user input handling, and dynamic conversion results.
-            </p>
-
-            <div class="technology-list">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>REST API</span>
-              <span>Fetch API</span>
-              <span>JSON</span>
-            </div>
-
-            <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; margin-top: 1rem;">
-              <a
-                href="https://github.com/RAVISHEORAN151"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-brands fa-github"></i> View GitHub Profile →
-              </a>
-            </div>
-
-          </div>
-        </article>
-
-
-        <!-- PROJECT 04: EXPENSE TRACKER -->
-
-        <article class="project-card" data-category="javascript web productivity">
-
-          <div class="project-banner">
-            <i class="fa-solid fa-piggy-bank"></i>
-
-            <div class="banner-text">
-              <h1 class="banner-title">Expense Tracker</h1>
-              <p class="banner-subtitle">TRACK • SAVE • PROSPER</p>
-            </div>
-
-            <span class="project-number">04</span>
-          </div>
-
-          <div class="project-content">
-
-            <div class="project-header">
-              <span class="project-type">Full-Stack Web Application</span>
-              <span class="project-status">completed</span>
-            </div>
-
-            <h2>Expense Tracker</h2>
-
-            <p>
-              A full-stack expense management application that helps users
-              track and manage their daily finances. Features include secure
-              user authentication, adding, editing, and deleting expenses,
-              expense searching and filtering, category-wise organization,
-              and personalized user settings. User accounts and expense
-              records are stored in MongoDB.
-            </p>
-
-            <div class="technology-list">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>Node.js</span>
-              <span>Express.js</span>
-              <span>MongoDB</span>
-              <span>JWT</span>
-              <span>REST API</span>
-            </div>
-
-            <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; margin-top: 1rem;">
-
-              <a
-                href="https://expense-tracker-frontend-vtfd.onrender.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                Live Demo →
-              </a>
-
-            </div>
-
-          </div>
-        </article>
-
-
-        <!-- PROJECT 05: TASKFLOW -->
-
-        <article class="project-card" data-category="javascript web productivity">
-
-          <div class="project-banner">
-            <i class="fa-brands fa-earlybirds"></i>
-
-            <div class="banner-text">
-              <h1 class="banner-title">TaskFlow</h1>
-              <p class="banner-subtitle">PLAN • ACT • ACHIEVE</p>
-            </div>
-
-            <span class="project-number">05</span>
-          </div>
-
-          <div class="project-content">
-
-            <div class="project-header">
-              <span class="project-type">Full-Stack Web Application</span>
-              <span class="project-status">completed</span>
-            </div>
-
-            <h2>Task Manager</h2>
-
-            <p>
-              TaskFlow is a full-stack task management application designed
-              to help users organize daily activities and improve
-              productivity. It provides user registration, login, and
-              authentication using JSON Web Tokens (JWT).
-
-              Users can create, update, delete, search, filter, and sort
-              tasks while managing priorities, due dates, and completion
-              status. The application also includes task statistics,
-              trash management with restore functionality, profile
-              management, password updates, and a responsive dark/light
-              theme interface.
-
-              The frontend communicates with a REST API built using
-              Node.js and Express.js, while MongoDB stores user and task
-              data.
-            </p>
-
-            <div class="technology-list">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>Node.js</span>
-              <span>Express.js</span>
-              <span>MongoDB</span>
-              <span>Mongoose</span>
-              <span>JWT Authentication</span>
-              <span>REST API</span>
-              <span>CRUD Operations</span>
-              <span>Responsive Design</span>
-              <span>Dark / Light Mode</span>
-              <span>Vercel</span>
-              <span>Render</span>
-            </div>
-
-            <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; margin-top: 1rem;">
-
-              <a
-                href="https://task-manager-frontend-swart-phi.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                Live Demo →
-              </a>
-
-              <a
-                href="https://github.com/RAVISHEORAN151/Task-Manager"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-brands fa-github"></i>
-                Source Code →
-              </a>
-
-            </div>
-
-          </div>
-        </article>
-
-
-        <!-- PROJECT 06: QUIZ MASTER -->
-
-        <article class="project-card" data-category="javascript web productivity">
-
-          <div class="project-banner">
-            <i class="fa-solid fa-brain"></i>
-
-            <div class="banner-text">
-              <h1 class="banner-title">Quiz Master</h1>
-              <p class="banner-subtitle">PLAY • LEARN • IMPROVE</p>
-            </div>
-
-            <span class="project-number">06</span>
-          </div>
-
-          <div class="project-content">
-
-            <div class="project-header">
-              <span class="project-type">Full-Stack Web Application</span>
-              <span class="project-status">completed</span>
-            </div>
-
-            <h2>Quiz Application</h2>
-
-            <p>
-              Quiz Master is a full-stack online quiz platform featuring
-              secure user authentication, multiple-choice questions,
-              a countdown timer, question navigation, automatic scoring,
-              and personalized result tracking. Users can manage their
-              profiles, update passwords, view quiz history, check
-              leaderboard rankings, and customize quiz settings.
-              The application uses a REST API for frontend-backend
-              communication and stores application data in MySQL.
-            </p>
-
-            <div class="technology-list">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>Node.js</span>
-              <span>Express.js</span>
-              <span>JWT</span>
-              <span>REST API</span>
-              <span>MySQL</span>
-              <span>Vercel</span>
-            </div>
-
-            <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; margin-top: 1rem;">
-
-              <a
-                href="https://quiz-application-frontend-five.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                Live Demo →
-              </a>
-
-              <a
-                href="https://github.com/RAVISHEORAN151/Quiz-Application"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-brands fa-github"></i>
-                View Source Code →
-              </a>
-
-            </div>
-
-          </div>
-        </article>
-
-
-        <!-- PROJECT 07: MEGABLOG -->
-
-        <article class="project-card" data-category="javascript web productivity">
-
-          <div class="project-banner">
-            <i class="fa-brands fa-studiovinari logo-icon"></i>
-
-            <div class="banner-text">
-              <h1 class="banner-title">MegaBlog</h1>
-              <p class="banner-subtitle">WRITE • SHARE • GROW</p>
-            </div>
-
-            <span class="project-number">07</span>
-          </div>
-
-          <div class="project-content">
-
-            <div class="project-header">
-              <span class="project-type">Full-Stack Blogging Application</span>
-              <span class="project-status">completed</span>
-            </div>
-
-            <h2>MegaBlog</h2>
-
-            <p>
-              MegaBlog is a full-stack blogging application built with
-              React, Redux Toolkit, Tailwind CSS, and Appwrite.
-              Users can sign up, log in, create, edit, delete, and read
-              blog posts with rich text content and image uploads.
-              It features user authentication, protected routes,
-              state management, and a responsive interface.
-              TinyMCE provides a rich text editing experience,
-              while Appwrite handles authentication, database,
-              and file storage.
-            </p>
-
-            <div class="technology-list">
-              <span>JavaScript</span>
-              <span>React</span>
-              <span>Vite</span>
-              <span>Appwrite</span>
-              <span>Redux Toolkit</span>
-              <span>Tailwind CSS</span>
-              <span>TinyMCE</span>
-              <span>React Router</span>
-              <span>Authentication</span>
-              <span>Image Uploads</span>
-              <span>Vercel</span>
-            </div>
-
-            <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; margin-top: 1rem;">
-
-              <a
-                href="https://app-write-mega-blog-l8pb.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                Live Demo →
-              </a>
-
-              <a
-                href="https://github.com/RAVISHEORAN151/AppWriteMegaBlog"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-brands fa-github"></i>
-                View Source Code →
-              </a>
-
-            </div>
-
-          </div>
-        </article>
-
-
-        <!-- PROJECT 08: CINETRACK -->
-
-        <article class="project-card" data-category="javascript web productivity">
-
-          <div class="project-banner">
-            <i class="fa-solid fa-compact-disc cinetrack-center"></i>
-
-            <div class="banner-text">
-              <h1 class="banner-title">CineTrack</h1>
-              <p class="banner-subtitle">SEARCH • WATCH • REMEMBER</p>
-            </div>
-
-            <span class="project-number">08</span>
-          </div>
-
-          <div class="project-content">
-
-            <div class="project-header">
-              <span class="project-type">Full-Stack Web Application</span>
-              <span class="project-status">completed</span>
-            </div>
-
-            <h2>CineTrack</h2>
-
-            <p>
-              CineTrack is a full-stack movie watchlist application built
-              with React, Redux Toolkit, Tailwind CSS, Node.js, Express.js,
-              and MongoDB. It allows users to register, log in securely,
-              and manage their personal movie collections.
-
-              Users can add, edit, delete, search, filter, and sort movies,
-              view detailed movie information, and organize titles into
-              watched and want-to-watch lists.
-
-              The application integrates the
-              <span style="display: inline-block; padding: 2px 8px; margin: 2px 0; border-radius: 6px; background: linear-gradient(90deg, rgba(16,185,129,0.16), rgba(59,130,246,0.16)); color: #10b981; font-weight: 700; border: 1px solid rgba(16,185,129,0.35);">
-                TMDB API
-              </span>
-              to search for movies and retrieve movie details, posters,
-              and related information. User accounts and movie data are
-              stored in MongoDB, with JWT authentication protecting
-              user-specific operations.
-
-              The frontend is deployed on Vercel, while the backend API
-              is deployed on Render.
-            </p>
-
-            <div class="technology-list">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>React</span>
-              <span>Vite</span>
-              <span>Redux Toolkit</span>
-              <span>React Router</span>
-              <span>React Hook Form</span>
-              <span>Tailwind CSS</span>
-              <span>Axios</span>
-              <span>Node.js</span>
-              <span>Express.js</span>
-              <span>MongoDB</span>
-              <span>Mongoose</span>
-              <span>REST API</span>
-              <span>JWT Authentication</span>
-              <span>bcrypt</span>
-
-              <span style="background: linear-gradient(90deg, rgba(16,185,129,0.18), rgba(59,130,246,0.18)); color: #10b981; border: 1px solid rgba(16,185,129,0.35); font-weight: 700;">
-                <i class="fa-solid fa-film"></i> TMDB API
-              </span>
-
-              <span>Git</span>
-              <span>GitHub</span>
-              <span>MongoDB Atlas</span>
-              <span>Postman</span>
-              <span>Vercel</span>
-              <span>Render</span>
-            </div>
-
-            <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; margin-top: 1rem;">
-
-              <a
-                href="https://cine-track-8eja.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                Live Demo →
-              </a>
-
-              <a
-                href="https://github.com/RAVISHEORAN151/CineTrack"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-brands fa-github"></i>
-                View Source Code →
-              </a>
-
-            </div>
-
-          </div>
-        </article>
-
-
-        <!-- PROJECT 09: WELLNESS AI -->
-
-        <article class="project-card" data-category="javascript web productivity ai">
-
-          <div class="project-banner">
             <i class="fa-solid fa-heart-pulse"></i>
 
             <div class="banner-text">
-              <h1 class="banner-title">WellnessAI</h1>
+              <p class="banner-title">WellnessAI</p>
               <p class="banner-subtitle">TRACK • IMPROVE • THRIVE</p>
             </div>
 
-            <span class="project-number">09</span>
+            <span class="project-number">01</span>
+
           </div>
 
           <div class="project-content">
 
             <div class="project-header">
-              <span class="project-type">Full-Stack AI Wellness Platform</span>
-              <span class="project-status">completed</span>
+              <span class="project-type">AI Wellness Platform</span>
+              <span class="project-status">Completed</span>
             </div>
 
             <h2>WellnessAI</h2>
 
-            <p>
-              WellnessAI is a full-stack health and wellness tracking
-              platform designed to help users build healthier habits
-              and monitor their daily progress. It allows users to track
-              steps, sleep, water intake, workouts, and meals, manage
-              personal fitness goals, monitor streaks, and visualize
-              health statistics through interactive dashboards.
-
-              The application features secure JWT-based authentication,
-              profile management, validated forms, and persistent data
-              storage using MongoDB. It also integrates
-
-              <span style="display: inline-block; padding: 2px 8px; margin: 2px 0; border-radius: 6px; background: linear-gradient(90deg, rgba(124,58,237,0.16), rgba(59,130,246,0.16)); color: #8b5cf6; font-weight: 700; border: 1px solid rgba(139,92,246,0.35);">
-                <i class="fa-solid fa-wand-magic-sparkles"></i> Gemini AI
-              </span>
-
-              to provide an AI-powered wellness assistant. Built with
-              React, Redux Toolkit, Tailwind CSS, Node.js, Express.js,
-              and MongoDB, the application is deployed using Vercel
-              and Render.
-            </p>
+            <ul class="project-points">
+              <li>Built a wellness application to track daily activity, sleep, water intake, workouts, and meals.</li>
+              <li>Developed goals, progress tracking, and interactive dashboards using React, Redux Toolkit, and Recharts.</li>
+              <li>Integrated Google Gemini AI for wellness assistance, with JWT authentication and MongoDB storage.</li>
+            </ul>
 
             <div class="technology-list">
-              <span>JavaScript</span>
               <span>React</span>
-              <span>Vite</span>
               <span>Redux Toolkit</span>
-              <span>Reselect</span>
-              <span>React Router</span>
-              <span>React Hook Form</span>
-              <span>Zod</span>
               <span>Tailwind CSS</span>
               <span>Node.js</span>
               <span>Express.js</span>
               <span>MongoDB</span>
-              <span>Mongoose</span>
-              <span>JWT Authentication</span>
-              <span>REST API</span>
-
-              <span style="background: linear-gradient(90deg, rgba(124,58,237,0.18), rgba(59,130,246,0.18)); color: #8b5cf6; border: 1px solid rgba(139,92,246,0.35); font-weight: 700;">
-                <i class="fa-solid fa-wand-magic-sparkles"></i> Gemini AI
-              </span>
-
-              <span>Recharts</span>
-              <span>Lucide React</span>
-              <span>Font Awesome</span>
-              <span>Git & GitHub</span>
-              <span>Vercel</span>
-              <span>Render</span>
+              <span>Gemini AI</span>
             </div>
 
-            <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; margin-top: 1rem;">
+            <div class="project-links">
 
               <a
-                href="wellness-ai-frontend-cw5h1uu34-hemant-sheoran.vercel.app"
+                href="https://wellness-ai-frontend.vercel.app/"
+                class="project-link"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="project-link"
               >
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                Live Demo →
+                Live demo
               </a>
 
               <a
                 href="https://github.com/RAVISHEORAN151/WellnessAI-frontend"
+                class="project-link"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="project-link"
               >
                 <i class="fa-brands fa-github"></i>
-                View Source Code →
+                Source code
               </a>
 
             </div>
 
           </div>
+
+        </article>
+
+
+        <!-- 02. CineTrack -->
+        <article class="project-card" data-category="react fullstack">
+
+          <div class="project-banner">
+
+           <i class="fa-solid fa-compact-disc"></i>
+
+            <div class="banner-text">
+              <p class="banner-title">CineTrack</p>
+              <p class="banner-subtitle">SEARCH • WATCH • REMEMBER</p>
+            </div>
+
+            <span class="project-number">02</span>
+
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-header">
+              <span class="project-type">Movie Tracking Platform</span>
+              <span class="project-status">Completed</span>
+            </div>
+
+            <h2>CineTrack</h2>
+
+            <ul class="project-points">
+              <li>Built a movie tracking application with personal watchlists and watched movie collections.</li>
+              <li>Integrated the TMDB API to search movies and display posters, ratings, and movie details.</li>
+              <li>Implemented user authentication and personalized movie data using Express and MongoDB.</li>
+            </ul>
+
+            <div class="technology-list">
+              <span>React</span>
+              <span>Redux Toolkit</span>
+              <span>React Router</span>
+              <span>Tailwind CSS</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MongoDB</span>
+              <span>TMDB API</span>
+            </div>
+
+            <div class="project-links">
+
+              <a
+                href="https://cine-track-flax-ten.vercel.app/"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live demo
+              </a>
+
+              <a
+                href="https://github.com/RAVISHEORAN151/CineTrack"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i>
+                Source code
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- 03. TaskFlow -->
+        <article class="project-card" data-category="fullstack">
+
+          <div class="project-banner">
+
+            <i class="fa-brands fa-earlybirds"></i>
+
+            <div class="banner-text">
+              <p class="banner-title">TaskFlow</p>
+              <p class="banner-subtitle">PLAN • ACT • ACHIEVE</p>
+            </div>
+
+            <span class="project-number">03</span>
+
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-header">
+              <span class="project-type">Task Management App</span>
+              <span class="project-status">Completed</span>
+            </div>
+
+            <h2>TaskFlow</h2>
+
+            <ul class="project-points">
+              <li>Built a task management application to organize tasks with priorities, due dates, and completion status.</li>
+              <li>Added search, filtering, sorting, statistics, and task restoration features.</li>
+              <li>Developed REST APIs using Node.js and Express, with MongoDB and JWT authentication.</li>
+            </ul>
+
+            <div class="technology-list">
+              <span>JavaScript</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MongoDB</span>
+              <span>JWT</span>
+              <span>REST APIs</span>
+            </div>
+
+            <div class="project-links">
+
+              <a
+                href="https://task-manager-frontend-swart-phi.vercel.app/"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live demo
+              </a>
+
+              <a
+                href="https://github.com/RAVISHEORAN151/Task-Manager"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i>
+                Source code
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- 04. Quiz Master -->
+        <article class="project-card" data-category="fullstack">
+
+          <div class="project-banner">
+
+            <i class="fa-solid fa-brain"></i>
+
+            <div class="banner-text">
+              <p class="banner-title">Quiz Master</p>
+              <p class="banner-subtitle">PLAY • LEARN • IMPROVE</p>
+            </div>
+
+            <span class="project-number">04</span>
+
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-header">
+              <span class="project-type">Online Quiz Platform</span>
+              <span class="project-status">Completed</span>
+            </div>
+
+            <h2>Quiz Master</h2>
+
+            <ul class="project-points">
+              <li>Built an online quiz application with timed questions and automatic score calculation.</li>
+              <li>Implemented quiz history, leaderboard rankings, and user profile settings.</li>
+              <li>Developed backend APIs using Node.js, Express, MySQL, and JWT authentication.</li>
+            </ul>
+
+            <div class="technology-list">
+              <span>JavaScript</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MySQL</span>
+              <span>JWT</span>
+              <span>REST APIs</span>
+            </div>
+
+            <div class="project-links">
+
+              <a
+                href="https://quiz-application-frontend-five.vercel.app/"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live demo
+              </a>
+
+              <a
+                href="https://github.com/RAVISHEORAN151/Quiz-Application"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i>
+                Source code
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- 05. MegaBlog -->
+        <article class="project-card" data-category="react">
+
+          <div class="project-banner">
+
+            <i class="fa-brands fa-studiovinari logo-icon"></i>
+
+            <div class="banner-text">
+              <p class="banner-title">MegaBlog</p>
+              <p class="banner-subtitle">WRITE • SHARE • GROW</p>
+            </div>
+
+            <span class="project-number">05</span>
+
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-header">
+              <span class="project-type">Blogging Platform</span>
+              <span class="project-status">Completed</span>
+            </div>
+
+            <h2>MegaBlog</h2>
+
+            <ul class="project-points">
+              <li>Built a blogging application to create, edit, delete, and read blog posts.</li>
+              <li>Integrated TinyMCE for rich text editing, image uploads, and protected routes.</li>
+              <li>Used React and Redux Toolkit for the frontend, with Appwrite for authentication, database, and storage.</li>
+            </ul>
+
+            <div class="technology-list">
+              <span>React</span>
+              <span>Redux Toolkit</span>
+              <span>Tailwind CSS</span>
+              <span>Appwrite</span>
+              <span>TinyMCE</span>
+            </div>
+
+            <div class="project-links">
+
+              <a
+                href="https://app-write-mega-blog-l8pb.vercel.app/"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live demo
+              </a>
+
+              <a
+                href="https://github.com/RAVISHEORAN151/AppWriteMegaBlog"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i>
+                Source code
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- 06. Expense Tracker -->
+        <article class="project-card" data-category="fullstack">
+
+          <div class="project-banner">
+
+            <i class="fa-solid fa-piggy-bank"></i>
+
+            <div class="banner-text">
+              <p class="banner-title">Expense Tracker</p>
+              <p class="banner-subtitle">TRACK • SAVE • PROSPER</p>
+            </div>
+
+            <span class="project-number">06</span>
+
+          </div>
+
+          <div class="project-content">
+
+            <div class="project-header">
+              <span class="project-type">Expense Management App</span>
+              <span class="project-status">Completed</span>
+            </div>
+
+            <h2>Expense Tracker</h2>
+
+            <ul class="project-points">
+              <li>Built an application to add, edit, delete, and manage daily expenses.</li>
+              <li>Implemented search, filtering, category-wise organization, and expense summaries.</li>
+              <li>Created backend APIs using Node.js and Express, with MongoDB and JWT authentication.</li>
+            </ul>
+
+            <div class="technology-list">
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MongoDB</span>
+              <span>JWT</span>
+            </div>
+
+            <div class="project-links">
+
+              <a
+                href="https://expense-tracker-frontend-vtfd.onrender.com"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live demo
+              </a>
+
+              <a
+                href="https://github.com/RAVISHEORAN151/Expense-Tracker"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i>
+                Source code
+              </a>
+
+            </div>
+
+          </div>
+
         </article>
 
       </section>
+
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
-      <p>© <span data-year>2026</span> Ravi Kumar. Designed &amp; developed with care.</p>
+
+      <p>
+        © <span data-year>2026</span> Ravi Kumar.
+        Designed &amp; developed with care.
+      </p>
+
+      <div class="footer-links">
+
+        <a href="mailto:YOUR_EMAIL@gmail.com">Email</a>
+
+        <a
+          href="https://github.com/RAVISHEORAN151"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+
+      </div>
+
     </footer>
 
   </div>
+
 </body>
 </html>
+```

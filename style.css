@@ -1307,3 +1307,25 @@ img {
   }
 }
 
+
+.project-links {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.project-links .project-link {
+  margin-top: 0;
+  white-space: nowrap;
+}
+
+.project-points {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.project-points li { margin-bottom: 6px; }
