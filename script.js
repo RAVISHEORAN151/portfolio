@@ -1,3 +1,21 @@
+// ===== UPDATE YOUR NUMBERS HERE =====
+const portfolio = {
+  cgpa: 7.80,
+};
+// ====================================
+
+const setText = (selector, value) => {
+  document.querySelectorAll(selector).forEach((el) => {
+    el.textContent = value;
+  });
+};
+
+// CGPA (home and education pages)
+setText("[data-cgpa]", portfolio.cgpa.toFixed(2));
+
+// Footer year
+setText("[data-year]", new Date().getFullYear());
+
 const themeToggle = document.querySelector("#themeToggle");
 const themeIcon = document.querySelector("#themeIcon");
 
@@ -58,3 +76,24 @@ filterButtons.forEach((button) => {
     });
   });
 });
+
+// Project numbers and count are worked out from the cards
+const projectCount = document.querySelector(".project-count");
+const twoDigits = (n) => String(n).padStart(2, "0");
+
+const updateProjectCount = () => {
+  if (!projectCount) return;
+  const visible = [...projectCards].filter((card) => card.style.display !== "none");
+  projectCount.textContent = twoDigits(visible.length);
+};
+
+projectCards.forEach((card, index) => {
+  const number = card.querySelector(".project-number");
+  if (number) number.textContent = twoDigits(index + 1);
+});
+
+filterButtons.forEach((button) => {
+  button.addEventListener("click", updateProjectCount);
+});
+
+updateProjectCount();
